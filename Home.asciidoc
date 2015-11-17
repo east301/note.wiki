@@ -1,4 +1,0 @@
-Note
-====
-
-* https://github.com/east301/note/wiki/DockerGrid[DockerGrid]: docker-based grid engine
